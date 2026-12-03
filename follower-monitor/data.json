@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T19:21:30Z",
+  "updated_at": "2026-12-03T18:12:52Z",
   "followers": [
     {
       "id": 161616901,
@@ -45,10 +45,6 @@
     {
       "id": 201331839,
       "login": "ashnafi1426"
-    },
-    {
-      "id": 63417797,
-      "login": "aza-ali"
     },
     {
       "id": 83650878,
@@ -651,6 +647,12 @@
   ],
   "events": [
     {
+      "kind": "perso",
+      "id": 63417797,
+      "login": "aza-ali",
+      "at": "2026-12-03T18:12:52Z"
+    },
+    {
       "kind": "nuovo",
       "id": 74741200,
       "login": "safinal",
@@ -1123,12 +1125,6 @@
       "id": 242987063,
       "login": "shahidazam2020-oss",
       "at": "2026-10-22T20:08:52Z"
-    },
-    {
-      "kind": "nuovo",
-      "id": 161616901,
-      "login": "aasimansari1",
-      "at": "2026-10-21T15:17:36Z"
     }
   ]
 }

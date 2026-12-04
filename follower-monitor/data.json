@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T18:12:52Z",
+  "updated_at": "2026-12-04T09:42:25Z",
   "followers": [
     {
       "id": 161616901,
@@ -301,6 +301,10 @@
     {
       "id": 287250064,
       "login": "themakerGlitch"
+    },
+    {
+      "id": 100570223,
+      "login": "tung1883"
     },
     {
       "id": 9716194,
@@ -646,6 +650,12 @@
     }
   ],
   "events": [
+    {
+      "kind": "nuovo",
+      "id": 100570223,
+      "login": "tung1883",
+      "at": "2026-12-04T09:42:25Z"
+    },
     {
       "kind": "perso",
       "id": 63417797,
@@ -1119,12 +1129,6 @@
       "id": 260784420,
       "login": "TizioQualunquee",
       "at": "2026-10-22T23:24:33Z"
-    },
-    {
-      "kind": "nuovo",
-      "id": 242987063,
-      "login": "shahidazam2020-oss",
-      "at": "2026-10-22T20:08:52Z"
     }
   ]
 }

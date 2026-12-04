@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T09:42:25Z",
+  "updated_at": "2026-12-04T19:06:26Z",
   "followers": [
     {
       "id": 161616901,
@@ -115,6 +115,10 @@
       "login": "Hamidooh"
     },
     {
+      "id": 139060876,
+      "login": "hariraja-07"
+    },
+    {
       "id": 350019139,
       "login": "harryfisher18"
     },
@@ -201,10 +205,6 @@
     {
       "id": 234746944,
       "login": "meharma-arif-developer"
-    },
-    {
-      "id": 160643822,
-      "login": "mohamedelmougy"
     },
     {
       "id": 182089390,
@@ -650,6 +650,18 @@
     }
   ],
   "events": [
+    {
+      "kind": "nuovo",
+      "id": 139060876,
+      "login": "hariraja-07",
+      "at": "2026-12-04T19:06:26Z"
+    },
+    {
+      "kind": "perso",
+      "id": 160643822,
+      "login": "mohamedelmougy",
+      "at": "2026-12-04T19:06:26Z"
+    },
     {
       "kind": "nuovo",
       "id": 100570223,
@@ -1117,18 +1129,6 @@
       "id": 5612024,
       "login": "rich-iannone",
       "at": "2026-10-23T19:15:52Z"
-    },
-    {
-      "kind": "nuovo",
-      "id": 75696486,
-      "login": "HawkForge",
-      "at": "2026-10-23T15:06:31Z"
-    },
-    {
-      "kind": "nuovo",
-      "id": 260784420,
-      "login": "TizioQualunquee",
-      "at": "2026-10-22T23:24:33Z"
     }
   ]
 }

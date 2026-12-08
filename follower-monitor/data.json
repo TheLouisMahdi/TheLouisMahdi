@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T17:54:38Z",
+  "updated_at": "2026-12-08T08:14:01Z",
   "followers": [
     {
       "id": 161616901,
@@ -89,6 +89,10 @@
     {
       "id": 136590233,
       "login": "engrshuvodas"
+    },
+    {
+      "id": 85725773,
+      "login": "ErBharatMalhotra"
     },
     {
       "id": 324627670,
@@ -660,6 +664,12 @@
   "events": [
     {
       "kind": "nuovo",
+      "id": 85725773,
+      "login": "ErBharatMalhotra",
+      "at": "2026-12-08T08:14:01Z"
+    },
+    {
+      "kind": "nuovo",
       "id": 139060876,
       "login": "hariraja-07",
       "at": "2026-12-04T19:06:26Z"
@@ -1130,12 +1140,6 @@
       "kind": "nuovo",
       "id": 2605401,
       "login": "kenjinote",
-      "at": "2026-10-23T19:15:52Z"
-    },
-    {
-      "kind": "nuovo",
-      "id": 5612024,
-      "login": "rich-iannone",
       "at": "2026-10-23T19:15:52Z"
     }
   ]

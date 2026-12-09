@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T20:31:32Z",
+  "updated_at": "2026-12-09T21:05:28Z",
   "followers": [
     {
       "id": 161616901,
@@ -249,10 +249,6 @@
     {
       "id": 74741200,
       "login": "safinal"
-    },
-    {
-      "id": 271632164,
-      "login": "salikhussain71-code"
     },
     {
       "id": 345766647,
@@ -589,10 +585,6 @@
       "login": "safinal"
     },
     {
-      "id": 271632164,
-      "login": "salikhussain71-code"
-    },
-    {
       "id": 345766647,
       "login": "sanjayadanushka712"
     },
@@ -666,6 +658,12 @@
     }
   ],
   "events": [
+    {
+      "kind": "perso",
+      "id": 271632164,
+      "login": "salikhussain71-code",
+      "at": "2026-12-09T21:05:28Z"
+    },
     {
       "kind": "nuovo",
       "id": 200442376,
@@ -1138,12 +1136,6 @@
       "kind": "perso",
       "id": 93768870,
       "login": "EhsanShahbazii",
-      "at": "2026-10-24T12:41:55Z"
-    },
-    {
-      "kind": "nuovo",
-      "id": 213227825,
-      "login": "mfurqaniftikhar",
       "at": "2026-10-24T12:41:55Z"
     }
   ]

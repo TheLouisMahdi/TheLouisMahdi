@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T12:31:05Z",
+  "updated_at": "2026-12-19T14:13:59Z",
   "followers": [
     {
       "id": 161616901,
@@ -245,6 +245,10 @@
     {
       "id": 239605457,
       "login": "PaulKabyn"
+    },
+    {
+      "id": 258091686,
+      "login": "projectx667"
     },
     {
       "id": 119727688,
@@ -706,6 +710,12 @@
     }
   ],
   "events": [
+    {
+      "kind": "nuovo",
+      "id": 258091686,
+      "login": "projectx667",
+      "at": "2026-12-19T14:13:59Z"
+    },
     {
       "kind": "nuovo",
       "id": 368033201,
@@ -1179,12 +1189,6 @@
       "id": 227850795,
       "login": "amwhoi",
       "at": "2026-10-30T01:02:15Z"
-    },
-    {
-      "kind": "nuovo",
-      "id": 295968417,
-      "login": "aliasgharebrahimi",
-      "at": "2026-10-28T16:39:35Z"
     }
   ]
 }

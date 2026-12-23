@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T18:59:57Z",
+  "updated_at": "2026-12-23T22:59:08Z",
   "followers": [
     {
       "id": 161616901,
@@ -57,6 +57,10 @@
     {
       "id": 244135779,
       "login": "bariewakjira-coder"
+    },
+    {
+      "id": 33483529,
+      "login": "bigpassenger"
     },
     {
       "id": 366734860,
@@ -209,10 +213,6 @@
     {
       "id": 7023566,
       "login": "manman4"
-    },
-    {
-      "id": 174292624,
-      "login": "MathematicalStatistics"
     },
     {
       "id": 123660194,
@@ -565,10 +565,6 @@
       "login": "manman4"
     },
     {
-      "id": 174292624,
-      "login": "MathematicalStatistics"
-    },
-    {
       "id": 123660194,
       "login": "MatthewMacri"
     },
@@ -706,6 +702,18 @@
     }
   ],
   "events": [
+    {
+      "kind": "nuovo",
+      "id": 33483529,
+      "login": "bigpassenger",
+      "at": "2026-12-23T22:59:08Z"
+    },
+    {
+      "kind": "perso",
+      "id": 174292624,
+      "login": "MathematicalStatistics",
+      "at": "2026-12-23T22:59:08Z"
+    },
     {
       "kind": "perso",
       "id": 258091686,
@@ -1173,18 +1181,6 @@
       "id": 111867946,
       "login": "0xdefimaster",
       "at": "2026-10-31T17:45:19Z"
-    },
-    {
-      "kind": "nuovo",
-      "id": 111867946,
-      "login": "0xdefimaster",
-      "at": "2026-10-31T12:35:36Z"
-    },
-    {
-      "kind": "nuovo",
-      "id": 23277273,
-      "login": "NotAFlightRisk",
-      "at": "2026-10-30T14:11:52Z"
     }
   ]
 }

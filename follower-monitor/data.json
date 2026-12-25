@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T22:59:08Z",
+  "updated_at": "2026-12-25T13:51:33Z",
   "followers": [
     {
       "id": 161616901,
@@ -249,10 +249,6 @@
     {
       "id": 119727688,
       "login": "rahuloraj"
-    },
-    {
-      "id": 144074554,
-      "login": "rian-fuzinelli"
     },
     {
       "id": 328856308,
@@ -610,7 +606,7 @@
     },
     {
       "id": 144074554,
-      "login": "rian-fuzinelli"
+      "login": "rianfuzinelli"
     },
     {
       "id": 328856308,
@@ -702,6 +698,12 @@
     }
   ],
   "events": [
+    {
+      "kind": "perso",
+      "id": 144074554,
+      "login": "rian-fuzinelli",
+      "at": "2026-12-25T13:51:33Z"
+    },
     {
       "kind": "nuovo",
       "id": 33483529,
@@ -1175,12 +1177,6 @@
       "id": 183567756,
       "login": "datasifaw",
       "at": "2026-10-31T21:37:25Z"
-    },
-    {
-      "kind": "perso",
-      "id": 111867946,
-      "login": "0xdefimaster",
-      "at": "2026-10-31T17:45:19Z"
     }
   ]
 }

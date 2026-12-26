@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T13:51:33Z",
+  "updated_at": "2026-12-26T13:09:05Z",
   "followers": [
     {
       "id": 161616901,
@@ -293,10 +293,6 @@
     {
       "id": 43516554,
       "login": "standardgalactic"
-    },
-    {
-      "id": 26924670,
-      "login": "sungeer"
     },
     {
       "id": 180283757,
@@ -698,6 +694,12 @@
     }
   ],
   "events": [
+    {
+      "kind": "perso",
+      "id": 26924670,
+      "login": "sungeer",
+      "at": "2026-12-26T13:09:05Z"
+    },
     {
       "kind": "perso",
       "id": 144074554,
@@ -1171,12 +1173,6 @@
       "id": 255503177,
       "login": "AnkitSaini491",
       "at": "2026-11-01T15:13:13Z"
-    },
-    {
-      "kind": "nuovo",
-      "id": 183567756,
-      "login": "datasifaw",
-      "at": "2026-10-31T21:37:25Z"
     }
   ]
 }

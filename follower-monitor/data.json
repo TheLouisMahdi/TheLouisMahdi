@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T16:08:47Z",
+  "updated_at": "2027-01-01T08:23:47Z",
   "followers": [
     {
       "id": 161616901,
@@ -41,6 +41,10 @@
     {
       "id": 309271662,
       "login": "arpitrajjj"
+    },
+    {
+      "id": 73559226,
+      "login": "arynull"
     },
     {
       "id": 85585962,
@@ -704,6 +708,12 @@
   "events": [
     {
       "kind": "nuovo",
+      "id": 73559226,
+      "login": "arynull",
+      "at": "2027-01-01T08:23:47Z"
+    },
+    {
+      "kind": "nuovo",
       "id": 134933605,
       "login": "kiirecodes",
       "at": "2026-12-30T16:08:47Z"
@@ -1174,12 +1184,6 @@
       "kind": "nuovo",
       "id": 336862857,
       "login": "coffsec",
-      "at": "2026-11-02T15:58:34Z"
-    },
-    {
-      "kind": "perso",
-      "id": 160643822,
-      "login": "mohamedelmougy",
       "at": "2026-11-02T15:58:34Z"
     }
   ]

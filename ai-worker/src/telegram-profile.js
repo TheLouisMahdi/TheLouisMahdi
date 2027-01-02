@@ -20,7 +20,7 @@ export const TELEGRAM_PROFILE_SECTIONS=[
   ["Music taste",[
     "Maintains a personal music-curation channel titled 'Tste of music'.",
     "The channel shows a broad taste centered strongly on Persian music across alternative, singer-songwriter, art-pop, rock, traditional/classical-influenced, and modern-fusion styles, with some international tracks as well.",
-    "Artists appearing repeatedly or notably include Mohsen Namjoo, Hesam Naseri, Alireza Ghorbani, Siavash Ghomayshi, Farhad Mehrad, Pallett, Damahi, Bomrani, Niaz Nawab, Ebi, Moein, Fereydoon Foroughi, and others; the channel also includes international artists such as Chris Rea, Zaz, Ed Sheeran, Fazil Say, and Kensington.",
+    "Artists appearing repeatedly or notably include , Hesam Naseri, Alireza Ghorbani, Siavash Ghomayshi, Farhad Mehrad, Pallett, Damahi, Bomrani, Niaz Nawab, Ebi, Moein, Fereydoon Foroughi, and others; the channel also includes international artists such as Chris Rea, Zaz, Ed Sheeran, Fazil Say, and Kensington.",
     "Mahdi explicitly praised music that combines traditional instruments with modern beats/rhythm and said he finds the resulting harmony especially beautiful.",
     "Treat this as a broad personal taste profile, not a fixed ranking of favorite artists."
   ]],
